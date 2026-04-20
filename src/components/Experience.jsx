@@ -8,7 +8,7 @@ const Experience = () => {
   const experiences = [
     {
       date: 'May 2025 - Present', // Note: User's CV says May 2025, adjusting based on input
-      title: 'Information Security Analyst Intern',
+      title: 'Information Security Analyst',
       company: 'Sri Lanka CERT | CC',
       description: [
         'Contributed to IT General Controls (ITGC) reviews by directly engaging with IT personnel in public sector organizations to evaluate security controls and practices.',
